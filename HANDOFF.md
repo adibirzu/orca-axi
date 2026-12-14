@@ -16,7 +16,8 @@ Updated: 2026-12-14 from `main` at `232c07b1b90effaf1e96337abd2a94031a29b7d1`. F
   - 8cc7811 2026-11-24 fix(hooks-audit): address R2 strict YAML typing and canonical hook flags
 
 ## Next
-1. Review and land or close the 1 open PR(s) listed below.
+1. Read `HANDOVER.md` first: it holds the fresh-worktree rule (line 9) and the Linear backlog pointer (line 17). This file is the short resume index; `HANDOVER.md` is the detailed record.
+2. Review and land or close the 1 open PR(s) listed below.
 
 ## Branch and PR
 - Base: `main` at `232c07b1b90effaf1e96337abd2a94031a29b7d1`.
@@ -47,4 +48,4 @@ npm run dev
 ## Pointers
 - Status owner: unknown.
 - Other state files present: `AGENTS.md`, `CLAUDE.md`.
-- Re-check with `python3 -I tools/hl-handoff-audit.py --check --repo .` from harness-library.
+- Re-check with `python3 -I <path to harness-library>/tools/hl-handoff-audit.py --check --repo <path to this checkout>`.
